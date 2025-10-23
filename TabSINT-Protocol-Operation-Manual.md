@@ -241,7 +241,9 @@ To update a protocol in **TabSINT** using **GitLab**:
 <details>
 <summary>Click to expand</summary>
 
-1. Install the **CMU_Installer.msi** onto your computer.  
+1. Install the **CMU_Installer.msi** onto your computer. 
+- _File location: `/Volumes/Spacelab/Projects/Alzheimers R01/TabSINT/CHA Media/CMU_Installer_v1.1.0.msi`_
+
 2. Unzip the provided **media folder** and place it somewhere accessible on your Windows computer.  
 3. Attach the **CHA headset** to the PC using a USB cable.  
 4. Find the shortcut for **“Creare Headset Media Updater”** by opening the **Start Menu** and typing the name in the search bar.  
