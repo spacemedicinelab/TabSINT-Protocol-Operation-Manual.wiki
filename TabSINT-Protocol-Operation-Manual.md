@@ -87,7 +87,6 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
      ><img width="523" height="831" alt="image" src="https://github.com/user-attachments/assets/2235dc51-9404-450e-90c8-7fe7b1ea0f20" />
 
 
-
 ## 3. Starting the Test Session
 1. From the **Admin View**, select **Exam View**.  
 2. Tap **Begin** to start the test session.  
