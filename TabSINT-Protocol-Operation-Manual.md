@@ -160,7 +160,7 @@ The protocol automatically runs the following exams **in order**:
 
 ### Manual Audiometry
 <details>
-<summary>Click to expand</summary>
+<summary> <mark> Click to expand <mark/> </summary>
 
 - The **Manual Audiometry** test requires **administrator assistance**. 
   ><img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/08f350fa-dbed-4913-b943-571658c209ff" />
@@ -179,7 +179,7 @@ Follow the steps below carefully:
 
 ### Hearing in Noise Test (HINT)
 <details>
-<summary>Click to expand</summary>
+<summary> <mark> Click to expand <mark/> </summary>
 
 When running **HINT Presentation 1**, the test will only advance if the participant correctly identifies **all words** in the first sentence list.
 - If the participant does **not** hear or correctly repeat all words in *Presentation 1*,  
@@ -200,7 +200,7 @@ If the **TabSINT APK** or firmware is ever updated, **please run through the ent
 
 ### Uploading Data from TabSINT
 <details>
-<summary>Click to expand</summary>
+<summary> <mark> Click to expand <mark/> </summary>
 
 To export and upload test data collected through TabSINT:
 
@@ -222,7 +222,7 @@ To export and upload test data collected through TabSINT:
 
 ### Updating Protocols via GitLab
 <details>
-<summary>Click to expand</summary>
+<summary> <mark> Click to expand <mark/> </summary>
 
 To update a protocol in **TabSINT** using **GitLab**:
 
@@ -239,7 +239,7 @@ To update a protocol in **TabSINT** using **GitLab**:
 
 ### Instructions for using the Creare Headset Media Updater 
 <details>
-<summary>Click to expand</summary>
+<summary> <mark> Click to expand <mark/></summary>
 
 1. Install the **CMU_Installer.msi** onto your computer. 
 - _File location: `/Volumes/Spacelab/Projects/Alzheimers R01/TabSINT/CHA Media/CMU_Installer_v1.1.0.msi`_
