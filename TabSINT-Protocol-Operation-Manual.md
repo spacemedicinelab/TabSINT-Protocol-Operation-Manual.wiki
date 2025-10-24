@@ -24,10 +24,10 @@
    - [Manual Audiometry](#manual-audiometry)
    - [Hearing in Noise Test (HINT)](#hearing-in-noise-test-hint)
 7. [Administrative Guidelines](#7-administrative-guidelines)
-   - [Uploading Data from TabSINT](#uploading-data-from-tabsint)
-   - [Updating TabSINT Protocols via GitLab](#updating-protocols-via-gitlab)
-   - [Instructions for using the Creare Headset Media Updater](#instructions-for-using-the-creare-headset-media-updater)
-   - [APK Installation Guide](#apk-installation-guide)
+   - [Uploading Data from TabSINT](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Uploading-Data-from-TabSINT)
+   - [Updating TabSINT Protocols via GitLab](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Updating-Protocols-via-GitLab)
+   - [Instructions for using the Creare Headset Media Updater](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Instructions-for-using-the-Creare-Headset-Media-Updater)
+   - [APK Installation Guide](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/APK-Installation-Guide)
 8. [Troubleshooting](#8-troubleshooting)
 
 
@@ -198,131 +198,13 @@ When running **HINT Presentation 1**, the test will only advance if the particip
 
 If the **TabSINT APK** or firmware is ever updated, **please run through the entire protocol** to verify all tests function correctly.
 
-### Uploading Data from TabSINT
-<details>
-<summary> <mark> Click to expand <mark/> </summary>
+### [Uploading Data from TabSINT](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Uploading-Data-from-TabSINT)
 
-To export and upload test data collected through TabSINT:
+### [Updating Protocols via GitLab](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Updating-Protocols-via-GitLab)
 
-1. Open **TabSINT** and go to the **Admin View** page.  
-2. From the top navigation bar, select **Results**. 
-   ><img width="557" height="139" alt="image" src="https://github.com/user-attachments/assets/d3334642-d62d-4f0a-949d-94b188191aca" />
- 
-3. Under the **Completed Tests** section, click the **blue “Export”** button to export **all completed tests** at once.
-   ><img width="550" height="348" alt="image" src="https://github.com/user-attachments/assets/61b326fd-7300-423d-9a70-41351ba51eb8" />
-4. The exported data will be automatically saved on the tablet at **My Files <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/648cc57b-e9c7-4953-b7a0-29b3c12de4ff" />**: `Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
-5. Next, **connect the tablet to your Windows computer** using a USB cable.  
-- If a pop-up appears on the tablet asking to “Allow access to data”, select **Allow**.  
-6. On your Windows computer, open **File Explorer <img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/90cf3327-3a0f-47b5-b3fb-808b1b54c200" />** and navigate to: `This PC\Galaxy Tab Active5\Internal storage\Documents\MONTREAL\tabsint-results\Montreal-TabSINT-Protocol`
+### [Instructions for using the Creare Headset Media Updater](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/Instructions-for-using-the-Creare-Headset-Media-Updater)
 
-   ><img width="585" height="381" alt="image" src="https://github.com/user-attachments/assets/a2c8f0f8-aa9d-49ea-acac-771ecf8f1a92" />
-7. Locate the exported data files (JSON format) and **upload them to the designated folder on DartFS**.  
-   
-</details>
-
-### Updating Protocols via GitLab
-<details>
-<summary> <mark> Click to expand <mark/> </summary>
-
-To update a protocol in **TabSINT** using **GitLab**:
-
-1. Navigate to the **Protocols** tab in TabSINT.  
-2. In the **Protocols** section, locate the **project** you wish to update.  
-3. Ensure the <mark> **yellow highlight** </mark> is on the target project (indicating it is selected).  
-4. Click the <img width="80" height="20" alt="image" src="https://github.com/user-attachments/assets/3e3e8390-997e-4872-bb8b-c31d5ea9e908" /> to apply the latest version of the protocol from GitLab.  
-<img width="507" height="372" alt="image" src="https://github.com/user-attachments/assets/eaa8a8da-ac87-42b9-9b3e-94f31389eafd" />
-
-> 💡 After updating, verify that all expected tests and media are present by running a full protocol check.
-
-</details>
-
-
-### Instructions for using the Creare Headset Media Updater 
-<details>
-<summary> <mark> Click to expand <mark/></summary>
-
-1. Install the **CMU_Installer.msi** onto your computer. 
-- _File location: `/Volumes/Spacelab/Projects/Alzheimers R01/TabSINT/CHA Media/CMU_Installer_v1.1.0.msi`_
-
-2. Unzip the provided **media folder** and place it somewhere accessible on your Windows computer.  
-3. Attach the **CHA headset** to the PC using a USB cable.  
-4. Find the shortcut for **“Creare Headset Media Updater”** by opening the **Start Menu** and typing the name in the search bar.  
-5. Double-click the **Updater**, and the following pop-up window will appear:  
-   ><img width="357" height="489" alt="image" src="https://github.com/user-attachments/assets/db964b6c-1e38-4815-8a36-ba8a72e6d362" />
-
-6. Select **File → Media** and navigate to the desired media folder.  
-   ><img width="510" height="144" alt="image" src="https://github.com/user-attachments/assets/037e8a43-b3e2-413c-a01c-218b2dad2356" />
-
-7. Select **Connection → Connect** to connect with the CHA headset.  
-   ><img width="505" height="173" alt="image" src="https://github.com/user-attachments/assets/f6334dbb-2bd7-4eee-95cc-405b0dbdb20e" />
-
-8. Select **Connection → Update Media** to begin the update.  
-   The process typically takes **about 5 minutes**, during which you will see files being added in the updater window.  
-   ><img width="500" height="676" alt="image" src="https://github.com/user-attachments/assets/9c339a67-5e4f-4961-96a6-fcb213a521fc" />
-
-
-<details>
-<summary>⚠️ <b>If prompted to “format the headset”</b></summary>
-
-<mark> Formatting the headset is **only required if requested** — otherwise, this step is **not necessary** </mark>
-
-Using the Updater will only **add files that were not previously present**; it will **not remove outdated files** or **replace files with the same name**.  
-If formatting is requested, follow the steps below for **best results**:
-
-**a)** Ensure the headset is properly connected by selecting **Connection → Connect** to connect with the CHA.  
-
-**b)** Erase existing media by selecting **Connection → Format Drive** (you may see a *Timeout* error — **don’t worry**).  
-
-**c)** Once formatting is complete, **close and reopen the Creare Headset Media Updater**, then follow the full update steps again to re-upload all media files.
-</details>
-
-</details>
-
-
-### APK Installation Guide
-
-<details>
-<summary> <mark> Click to expand <mark/></summary>
-
-1. **Enable File Transfer on the Android Device**
-
-_To transfer the APK to the device, file transfer needs to be enabled. To check if file transfer is enabled, connect your Android device to a computer and use a file explorer to open the device’s folder system. If the folder system is not empty, file transfer is enabled, and you can skip Step 1. Otherwise, follow the steps below to enable file transfer._
-
-a). On the Android device, open **Settings → About Tablet/Phone**.  
-
-b). In **About Tablet/Phone**, select **Software Information**.  
-
-c). Locate **Build Number** and **tap it repeatedly** until a notification appears stating **“You are now a developer.”**  
-
-d). Navigate back to the main **Settings** page and select **Developer Options**.  
-
-e). Turn on **Developer Options** using the **On** toggle.  
-
-f). Scroll down to **Default USB Configuration**, select it, and change the setting to **Transferring files**.  
-
-><img width="628" height="348" alt="image" src="https://github.com/user-attachments/assets/ad4f3014-6dd2-4e84-b0e0-a45dd03f2567" />
-
-
-2. **Connect the Android Device to the Computer**
-
-a). **Connect your Android device via USB** to a computer that has the APK available (if not already connected).  
-
-b). Using a **file explorer**, **copy the APK file** into the connected Android device’s folder system — specifically to the **Download** folder.  
-
-><img width="417" height="137" alt="image" src="https://github.com/user-attachments/assets/c04fc9b4-0c31-4193-afe3-88ed36508b32" />
-
-
-3. **Install the Application**
-
-a). On the Android device, open the **Files** application and locate the APK inside the **Download** folder.  
-
-><img width="342" height="41" alt="image" src="https://github.com/user-attachments/assets/8e779eca-5d39-48da-91e5-6c609d569bf0" />
-
-b). **Double-click the APK file** and follow the **on-screen installation instructions** to complete the installation.  
-
-><img width="217" height="351" alt="image" src="https://github.com/user-attachments/assets/e7056565-46df-4d7e-855b-bbce60c6df48" />
-
-</details>
+### [APK Installation Guide](https://github.com/spacemedicinelab/TabSINT-Protocol-Operation-Manual/wiki/APK-Installation-Guide)
 
 
 ## 8. Troubleshooting
