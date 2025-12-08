@@ -1,4 +1,3 @@
-# TabSINT Protocol Operation Manual
 **Project:** Auditory Tests to Predict Alzheimer’s Disease
 
 **Prepared by:** Space Medicine Innovation Lab
