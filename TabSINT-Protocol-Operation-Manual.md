@@ -102,7 +102,7 @@ The protocol automatically runs the following exams **in order**:
 
 1. Manual Audiometry  
 2. Most Comfortable Level
-3. Fixed Level Frequency Threshold Technique
+3. High Frequency Audiometry Test
 4. Triple Digit Test — Energetic Noise 
 5. Staggered Spondaic Words Test
 6. Triple Digit Test — Two-Talker Babble
