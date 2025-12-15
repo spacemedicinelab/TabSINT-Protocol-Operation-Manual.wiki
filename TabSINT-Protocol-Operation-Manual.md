@@ -1,6 +1,6 @@
 **Project:** Auditory Tests to Predict Alzheimer’s Disease
 
-**Prepared by:** Space Medicine Innovation Lab
+**Prepared by:** Suwen Wu
 
 **Last Updated Version:** 79ceb081
 
@@ -82,8 +82,10 @@ Before beginning any test session, ensure both the **tablet** and **headset** ba
    - When the headset **is charging**, the battery level will always appear as a **full green bar (100%)**, which does not reflect the real charge state.  
      ><img width="489" height="511" alt="image" src="https://github.com/user-attachments/assets/671ad3a2-d153-4e0b-9757-86e44a29b70b" />
 
-5. Charge the headset **overnight if needed**, but **avoid charging for more than two consecutive nights**.  
+5. Charge the headset **overnight if needed**.  
+   - 🔴 **WARNING: <mark>Do NOT charge for more than two consecutive nights**</mark> —-> prolonged charging can degrade battery lifespan and reduce overall battery performance.
    - ⚠️ <mark>Low battery can cause errors or interruptions during testing.</mark>
+
      ><img width="523" height="831" alt="image" src="https://github.com/user-attachments/assets/2235dc51-9404-450e-90c8-7fe7b1ea0f20" />
 
 
@@ -115,20 +117,19 @@ The protocol automatically runs the following exams **in order**:
 ## 5. Test Menu Overview
 
 ### Practice Exams
-- Practice: Manual Audiometry  
-- Practice: Fixed Level Frequency Threshold Technique  
-- Practice: Triple Digit Test — Energetic Noise  
-- Practice: Staggered Spondaic Words Test  
-- Practice: Triple Digit Test — Two-Talker Babble  
-- Practice: Dichotic Digits Test  
-- Practice: Hearing in Noise Test — Energetic Noise  
-- Practice: Gap Detection Test  
-- Practice: Hearing in Noise Test — Two-Talker Babble  
-
+- Practice: Manual Audiometry
+- Practice: Triple Digit Test — Energetic Noise
+- Practice: Staggered Spondaic Words Test
+- Practice: Triple Digit Test — Two-talker Babble
+- Practice: Dichotic Digits Test
+- Practice: Hearing in Noise Test — Energetic Noise
+- Practice: Gap Detection Test
+- Practice: Hearing in Noise Test — Two-talker Babble
+       
 ### Formal Exams
 - Manual Audiometry  
 - Most Comfortable Level  
-- Fixed Level Frequency Threshold Technique  
+- High Frequency Audiometry Test
 - Triple Digit Test — Energetic Noise  
 - Staggered Spondaic Words Test  
 - Triple Digit Test — Two-Talker Babble  
