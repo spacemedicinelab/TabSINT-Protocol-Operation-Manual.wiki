@@ -2,10 +2,12 @@
 
 **Prepared by:** Suwen Wu
 
-**Last Updated Version:** 79ceb081
+**Last Updated Version:** 125eb0de
+
+**TabSINT APK:** tabsint_4_9_1_beta_20251212.apk
 
 **WAHTS device for Montreal:**
-- E0010036 (ChaFileSystem dolphin_6 and Firmware 2025-10-17_dolphin_7 installed)
+- E0010036 (ChaFileSystem dolphin-8 and Firmware Dolphin-8 installed) (BEEN TAKEN BACK TO THE LAB 12/18/2025)
 - high-output headset：C3310341
 
 ## Table of Contents
