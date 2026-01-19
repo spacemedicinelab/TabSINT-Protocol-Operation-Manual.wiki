@@ -1,6 +1,6 @@
 **Project:** Auditory Tests to Predict Alzheimer’s Disease
 
-**Prepared by:** Suwen Wu
+**Author:** Suwen Wu
 
 **Last Updated Version:** 125eb0de
 
