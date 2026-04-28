@@ -4,11 +4,11 @@
 
 **Last Updated Version:** 125eb0de
 
-**TabSINT APK:** tabsint_4_9_1_beta_20251212.apk
+**TabSINT APK:** app-debug.apk
 
 **WAHTS device for Montreal:**
 - E0010036 (ChaFileSystem dolphin-8 and Firmware Dolphin-8 installed) (BEEN TAKEN BACK TO THE LAB 12/18/2025)
-- high-output headset：C3310341
+- high-output headset：C3310341. Firmware：Elk 0
 
 ## Table of Contents
 1. [Turning On and Preparing the WAHTS Headset](#1-turning-on-and-preparing-the-wahts-headset)
