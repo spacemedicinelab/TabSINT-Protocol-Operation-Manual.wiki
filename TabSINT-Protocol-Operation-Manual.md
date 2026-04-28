@@ -2,7 +2,7 @@
 
 **Author:** Suwen Wu
 
-**Last Updated Version:** 125eb0de
+**Last Updated Version:** e27bcced
 
 **TabSINT APK:** app-debug.apk
 
